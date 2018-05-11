@@ -1,18 +1,12 @@
 The normal Discord server usually has permissions setup by either experience or trial, error and guesswork. This is a guide dedicated to the topic of setting up an effective permission system.
 
-## The recommended role order and structure (also works as a Getting Started section)
+## The recommended role order and structure
 
 An example of a clean role structure.
 
 Context: The following one assumes an Administrator as a Moderator and Core Administrator as a Manager. 8E and 8B are roles for an internal system and have no special permissions. Music Bots is a role to lock out certain bots from all channels. Bots is placed below staff members and has no special permissions. IveBot role has special permissions. The Member role has no special features and is used for a verification system.
 
 ![](https://u.teknik.io/tFqxY.png)
-
-With a similar setup, here's how to implement your custom needs (open an issue at the issue tracker in case your need is not mentioned here).
-
-1) Colour Roles
-
-If you used the above setup and tips to get started, ensure you read Tips.
 
 ## Tips
 
@@ -52,9 +46,7 @@ You absolutely CANNOT put roles in any order just to make them look better in th
 
 This may enable certain staff members with certain privileges to have more leverage than others. In extreme cases, a Helper may even ban an Administrator. It is better to keep the colour roles if any above the Member role and make the Helper and Administrator roles colourless.
 
-### 7) Create an alternate account to test each and every change you make.
-
-Changing permissions can have a domino effect. It is better to test each permission instead of regretting later.
+### 7) Changing permissions can have a domino effect.
 
 ### 8) If you have a bot role, do not give it special permissions.
 
